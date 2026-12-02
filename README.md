@@ -66,9 +66,6 @@ and user-friendly web applications.
 ### 🔎 CI
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=github-actions&logoColor=white)
 
-### 🌐 &nbsp;Browser
-![Google Chrome](https://img.shields.io/badge/Google%20Chrome-4285F4?logo=GoogleChrome&logoColor=white)
-
 <hr>
 
 <p align="start">
