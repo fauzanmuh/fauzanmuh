@@ -85,6 +85,20 @@ Here are some ideas to get you started:
 </div>
 </div>
 
+<h3 align="left">Contribution Activity</h3>
 <div align="center">
-<img src="https://raw.githubusercontent.com/fauzanmuh/fauzanmuh/output/snake.svg" alt="Snake animation" />
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/fauzanmuh/fauzanmuh/output/galaga-contribution-graph-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/fauzanmuh/fauzanmuh/output/galaga-contribution-graph.svg"
+    />
+    <img
+      alt="Galaga Contribution Graph"
+      src="https://raw.githubusercontent.com/fauzanmuh/fauzanmuh/output/galaga-contribution-graph.svg"
+    />
+  </picture>
 </div>
