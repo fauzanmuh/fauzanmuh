@@ -116,7 +116,6 @@ and user-friendly web applications.
 
 </details>
 
-<br />
 <hr>
 
 <p align="start">
