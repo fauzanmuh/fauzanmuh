@@ -114,4 +114,28 @@ and user-friendly web applications.
   </picture>
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:7aa2f7&height=120&section=footer" />
+<div align="center">
+  <h3>Thanks for visiting my profile!</h3>
+  <p>
+    <i>Turning ideas into digital experiences.</i>
+  </p>
+  <a href="https://linktr.ee/fauzanmuh">
+    <img
+      src="https://img.shields.io/badge/Connect%20with%20me-43E660?style=for-the-badge&logo=linktree&logoColor=white"
+      alt="Connect with me"
+    />
+  </a>
+  <a href="https://github.com/fauzanmuh">
+    <img
+      src="https://img.shields.io/badge/Follow%20me-181717?style=for-the-badge&logo=github&logoColor=white"
+      alt="Follow me on GitHub"
+    />
+  </a>
+  <br />
+  <br />
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:414868,100:7aa2f7&height=120&section=footer"
+    width="100%"
+    alt="Footer"
+  />
+</div>
