@@ -71,13 +71,23 @@ and user-friendly web applications.
 <p align="start">
  <img src="https://komarev.com/ghpvc/?username=fauzanmuh&abbreviated=true&color=brightgreen" /></p>
  
-<p align="center"><img src="https://nirzak-streak-stats.vercel.app/?user=fauzanmuh&theme=tokyonight&hide_border=false" alt="fauzanmuh"  /></p>
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com/?user=fauzanmuh&theme=tokyonight&hide_border=false"
+    alt="GitHub Streak Stats"
+  />
+</p>
 
 <hr>
+
 <p align="center">
  <img src="https://media.giphy.com/media/W5eoZHPpUx9sapR0eu/giphy.gif" width="30px" alt="Git"/>&nbsp;<i><b>Git Activeness</b></i></p>
-
-<p align="center"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=fauzanmuh" alt="fauzanmuh" /></a> </p>
+<p align="center">
+  <img
+    src="https://github-profile-trophy-liard-delta.vercel.app/?username=fauzanmuh&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10"
+    alt="GitHub Profile Trophy"
+  />
+</p>
 
 <div align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=fauzanmuh&theme=tokyonight" height="300" alt="activity-graph graph"  />
