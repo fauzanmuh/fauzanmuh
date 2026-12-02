@@ -1,9 +1,14 @@
-# Hello there! <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="35px">
+# Hi there, I'm Muhammad Fauzan 👋
 
-Here are some ideas to get you started:
+### Full Stack Web Developer | Laravel & Next.js
 
-- 💬 Ask me about anything you want to discuss :grin:
-- 📫 How to reach me: [Click Me](https://linktr.ee/fauzanmuh)
+Passionate about building scalable, reliable,
+and user-friendly web applications.
+
+- 🔭 Working on full-stack web applications.
+- 🌱 Currently exploring PostgreSQL and Supabase.
+- 💬 Ask me about Laravel, Next.js, and REST APIs.
+- 📫 Connect with me: [Linktree](https://linktr.ee/fauzanmuh)
 
 ### 🧑‍💻 &nbsp;Tech Stack
 ![HTML](https://img.shields.io/badge/HTML-%23E34F26.svg?logo=html5&logoColor=white)
@@ -78,10 +83,16 @@ Here are some ideas to get you started:
 <p align="center"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=fauzanmuh" alt="fauzanmuh" /></a> </p>
 
 <div align="center">
-  <img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=fauzanmuh&theme=tokyonight" height="300" alt="activity-graph graph"  />
-<div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; justify-content: center; align-items: center;">
- <img src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=fauzanmuh&theme=tokyonight" />
- <img src="http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=fauzanmuh&theme=tokyonight" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=fauzanmuh&theme=tokyonight" height="300" alt="activity-graph graph"  />
+<div align="center">
+  <img
+    width="49%"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=fauzanmuh&theme=tokyonight"
+  />
+  <img
+    width="49%"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=fauzanmuh&theme=tokyonight"
+  />
 </div>
 </div>
 
@@ -102,3 +113,5 @@ Here are some ideas to get you started:
     />
   </picture>
 </div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:7aa2f7&height=120&section=footer" />
