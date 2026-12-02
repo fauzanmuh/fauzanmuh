@@ -128,8 +128,6 @@ and user-friendly web applications.
       alt="Follow me on GitHub"
     />
   </a>
-  <br />
-  <br />
   <img
     src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:414868,100:7aa2f7&height=120&section=footer"
     width="100%"
